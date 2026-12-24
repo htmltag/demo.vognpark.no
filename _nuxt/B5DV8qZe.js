@@ -1,0 +1,1 @@
+import{e as t,c as l,B as n,a as s,t as p,o}from"./D4d4M6vq.js";const r={class:"vp-plate__value"},d=t({__name:"PlateBadge",props:{value:{},size:{default:"md"}},setup(a){return(i,e)=>(o(),l("span",{class:n(["vp-plate",`vp-plate--${a.size}`])},[e[0]||(e[0]=s("span",{class:"vp-plate__band","aria-hidden":"true"},"N",-1)),s("span",r,p(a.value),1)],2))}});export{d as _};

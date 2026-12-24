@@ -1,0 +1,1 @@
+import{as as o,at as a}from"./D4d4M6vq.js";import{b as i}from"./BPol9ZKn.js";import"./Ceiqvh25.js";const l=o(async f=>{let e,t;{const{profile:r,refresh:s}=i();r.value||([e,t]=a(()=>s()),e=await e,t());return}});export{l as default};

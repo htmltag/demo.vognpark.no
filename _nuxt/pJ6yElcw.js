@@ -1,0 +1,1 @@
+import{a5 as o,ap as t,h as r,a6 as e}from"./Ceiqvh25.js";function n(a,s){return!!(a&&r(e(a),s))}function C(a){return n(a,"manageCosts")}function i(a){return n(a,"viewCosts")}function c(a){return C(a)?o:i(a)?t:[]}export{C as a,c as b,i as c};

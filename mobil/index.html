@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="no" data-theme="dark">
+  <head><meta name="robots" content="noindex" /><script>
+(function () {
+  var path = sessionStorage.getItem('zipbil.demo.path');
+  if (!path) return;
+  sessionStorage.removeItem('zipbil.demo.path');
+  history.replaceState(null, '', path);
+})();
+</script>
+    <meta charset="UTF-8" />
+    <title>ZipBil</title>
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b0f19" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="ZipBil – oversikt over bilen din: EU-kontroll, service og teknisk data."
+    />
+    <script>
+      /**
+       * Theme bootstrap: resolves the stored preference (or the system setting)
+       * before the first paint, so the app never flashes the wrong theme.
+       * `src/services/theme.ts` keeps it in sync afterwards.
+       */
+      (function () {
+        var DARK_BG = '#0b0f19';
+        var LIGHT_BG = '#f8fafc';
+
+        try {
+          var stored = window.localStorage.getItem('zipbil_theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var dark = stored === 'dark' || ((stored === 'system' || !stored) && prefersDark);
+          var theme = dark ? 'dark' : 'light';
+          var root = document.documentElement;
+
+          root.setAttribute('data-theme', theme);
+          root.classList.toggle('ion-palette-dark', dark);
+          root.style.colorScheme = theme;
+
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', dark ? DARK_BG : LIGHT_BG);
+          }
+        } catch (error) {
+          // Private mode or a browser without localStorage: keep the defaults.
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/mobil/assets/index-Dn8s1XoT.js"></script>
+    <link rel="modulepreload" crossorigin href="/mobil/assets/runtime-core.esm-bundler-DEa-8D_P.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-Ct2aBEue-DSA0eRZM.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-ZjP4CjeZ-DJ1DGIsW.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-B4IBdPVJ-B5m0tkhm.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/rolldown-runtime-DK3Fl9T5.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-CohRJRIu-DNUMaEaW.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-D0YpjgON-B0Wt8_zL.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-BmVRXR1y-xG3R35bY.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-BMPN55of-C0P_qWS_.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/preload-helper-CMUhDbzd.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-ChsJlFCQ-C4o4wmkb.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-V1THdfzs-GU_QYqLi.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-D7-vHX0A-CaIMlpYY.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-Dvyv9SMk-B9v1jJ8S.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/p-Uk13YgEc-BJPfYfsX.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/vue-i18n-BE1YbFgV.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/dist-BAf4V6bU.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/i18n-Bl43qiN_.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/errors-DaysTQy6.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/context-BJbIMb2h.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/assigned-forms-BGQcVmJr.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/models-08DPv9iq.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/garage-wVXO4bJ-.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/notifications-CJxLC6sD.js">
+    <link rel="modulepreload" crossorigin href="/mobil/assets/reset-B_gbk-8t.js">
+    <link rel="stylesheet" crossorigin href="/mobil/assets/index-TtkCU7Gd.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

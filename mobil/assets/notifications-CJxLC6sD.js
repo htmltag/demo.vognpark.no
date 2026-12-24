@@ -1,0 +1,1 @@
+import{z as e}from"./runtime-core.esm-bundler-DEa-8D_P.js";import{o as t}from"./errors-DaysTQy6.js";var n=3e5,r=e(0),i=0;async function a(e={}){let a=Date.now();if(!(!e.force&&i>0&&a-i<n)){i=a;try{r.value=(await t.getUnreadNotificationCount()).count}catch{}}}var o={unreadCount:r,refreshUnread:a,markedRead(){r.value=Math.max(0,r.value-1)},clear(){r.value=0,i=0}};export{o as t};

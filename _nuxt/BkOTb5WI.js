@@ -1,0 +1,1 @@
+import{D as a,M as f,y as d,g as p,z as y}from"./D4d4M6vq.js";function v(r,c,u){const t=a(),i=f();function s(){const e=t.query[r];return typeof e=="string"?e:u}const o=d(s());return p(()=>t.query[r],()=>{o.value=s()}),y({get:()=>c().find(e=>e===o.value)??u,set:e=>{if(o.value=e,s()===e)return;const n={...t.query};e===u?delete n[r]:n[r]=e,i.replace({query:n})}})}export{v as u};

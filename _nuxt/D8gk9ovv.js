@@ -1,0 +1,1 @@
+import{y as t}from"./D4d4M6vq.js";function c(){const n=t(null);function e(u){n.value=u}async function i(){const u=n.value;n.value=null,u&&await u.run()}function o(){n.value=null}return{pending:n,ask:e,confirmPending:i,cancelPending:o}}export{c as u};

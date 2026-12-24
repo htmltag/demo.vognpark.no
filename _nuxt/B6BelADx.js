@@ -1,0 +1,1 @@
+import{u}from"./DPRghctu.js";import{u as c}from"./DHxIyWgf.js";import{f as m}from"./D4d4M6vq.js";function h(){const{t}=m(),{organizations:a,switchOrganization:i}=u(),{showToast:r}=c();function s(n){const o=a.value.find(e=>e.organization.id===n);return o?(i(n),r(t("companySwitch.done",{name:o.organization.name})),!0):!1}return{switchCompany:s}}export{h as u};

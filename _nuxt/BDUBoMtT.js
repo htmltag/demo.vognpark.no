@@ -1,0 +1,1 @@
+import{u as l}from"./DPRghctu.js";import{M as f,G as m,g as h}from"./D4d4M6vq.js";function g(r,u){const{activeId:n}=l(),s=f(),c=m();let t=0,e=!1;h(n,(o,a)=>{!a||o===a||e||(e=!0,t+=1,u(),s.push(c(r)))});function i(){t+=1;const o=t,a=n.value;return()=>!e&&o===t&&n.value===a}return{begin:i,hasLeft:()=>e}}export{g as u};
